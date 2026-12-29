@@ -1,0 +1,22 @@
+__pycache__/
+
+# training data - to release later.
+dat/
+
+# torch net folders - to release later.
+net_pretrain*/
+net_ablation*/
+net_fixmatch*/
+
+# scripts
+a*.py
+!a1_backbone.py
+!a2_pretrain.py
+
+b*.py
+!b1_transfer.py
+!b2_fixmatch.py
+
+# interface - to release later.
+run_matchsafp.py
+test*
